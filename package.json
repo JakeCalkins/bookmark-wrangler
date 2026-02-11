@@ -1,0 +1,39 @@
+{
+  "name": "bookmark-wrangler",
+  "version": "5.0.0",
+  "description": "CLI tool to organize and validate bookmark exports from multiple browsers",
+  "type": "module",
+  "main": "dist/cli.js",
+  "bin": {
+    "bookmarks-fixer": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "npm test && rm -rf dist && tsc",
+    "dev": "tsx src/cli.ts",
+    "start": "node dist/cli.js",
+    "test": "vitest run",
+    "test:watch": "vitest --watch"
+  },
+  "keywords": [
+    "bookmarks",
+    "organizer",
+    "cli"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@huggingface/transformers": "^3.8.1",
+    "adm-zip": "^0.5.16",
+    "ollama": "^0.6.3",
+    "p-limit": "^6.1.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "devDependencies": {
+    "@types/adm-zip": "^0.5.7",
+    "@types/node": "^22.13.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  }
+}

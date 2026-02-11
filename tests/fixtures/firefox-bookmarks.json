@@ -1,0 +1,52 @@
+{
+  "roots": {
+    "bookmark_bar": {
+      "children": [
+        {
+          "guid": "bookmark1",
+          "title": "Mozilla",
+          "index": 0,
+          "dateAdded": 1609460100000,
+          "lastModified": 1609460100000,
+          "id": 1,
+          "typeCode": 1,
+          "type": "text/x-moz-place",
+          "uri": "https://www.mozilla.org",
+          "iconuri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+        },
+        {
+          "guid": "bookmark2",
+          "title": "Reddit",
+          "index": 1,
+          "dateAdded": 1609460200000,
+          "id": 2,
+          "typeCode": 1,
+          "type": "text/x-moz-place",
+          "uri": "https://www.reddit.com",
+          "tags": ["social", "news"]
+        },
+        {
+          "guid": "folder1",
+          "title": "Tools",
+          "index": 2,
+          "dateAdded": 1609460300000,
+          "id": 3,
+          "typeCode": 2,
+          "type": "text/x-moz-place-container",
+          "children": [
+            {
+              "guid": "bookmark3",
+              "title": "Figma",
+              "index": 0,
+              "dateAdded": 1609460400000,
+              "id": 4,
+              "typeCode": 1,
+              "type": "text/x-moz-place",
+              "uri": "https://www.figma.com"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
